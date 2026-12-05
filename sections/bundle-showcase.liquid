@@ -52,7 +52,6 @@
 
       {%- comment -%} Card 2 — The Full Kit (order-1 on mobile) {%- endcomment -%}
       <div class="bundle__card bundle__card--2">
-        <div class="bundle__badge">{{ 'sections.bundle.card_2_badge' | t }}</div>
         <div class="bundle__card-image-wrap">
           {%- if section.settings.card_2_image != blank -%}
             {{
@@ -73,10 +72,6 @@
           <div class="bundle__card-pricing">
             <span class="bundle__price">
               {{ 'sections.bundle.card_2_price' | t }}
-              <span class="bundle__currency">{{ settings.currency_symbol }}</span>
-            </span>
-            <span class="bundle__price-original">
-              {{ 'sections.bundle.card_2_original_price' | t }}
               <span class="bundle__currency">{{ settings.currency_symbol }}</span>
             </span>
           </div>
